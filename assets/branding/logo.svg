@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181C26"/>
+      <stop offset="100%" stop-color="#0D0F14"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#bgGrad)" stroke="url(#accentGrad)" stroke-width="6"/>
+  <path d="M88 74 L182 128 L88 182 Z" fill="url(#accentGrad)" opacity="0.92"/>
+  <text x="128" y="216" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="24" letter-spacing="4" fill="#E2E8F0">SK PLAYER</text>
+</svg>
